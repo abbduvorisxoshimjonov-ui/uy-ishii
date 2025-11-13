@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 56px;
+    height: 46px;
+}
+
+.bir {
+    display: flex;
+    gap: 60px;
+    justify-content: space-around;
+    align-items: center;
+    text-align: end;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: black;
+    align-items: center;
+    padding-left: 50px;
+    padding-right: 50px;
+    height: 82px;
+}
+
+.bir h3 {
+    color: white;
+
+}
+
+.ikki:hover{
+    background-color: #F1A900;
+}
+
+
+.ikki {
+
+    color: black;
+}
+
+.pc{
+    width: 273px;
+    height: 73px;
+    /* background-color: #F1A900; */
+}
+
+.console{
+    width: 273px;
+    height: 73px;
+    background-color: black;
+    color: white;
+}
+
+.pc:hover {
+    background-color: #F1A900;
+}
+
+.box1 {
+    display: flex;
+    gap: 1px;
+    background-color: #222222;
+    color: white;
+    align-items: center;
+    height: 50px;
+    margin: auto;
+
+}
+
+.box1 p {
+    margin: auto;
+    margin-top: 14px;
+}
+
+.ota2 {
+    height: 797px;
+    border: 2px solid black;
+    margin: auto;
+    background-image: url(./026b441a88dfc0194633755f033f7f553dfded55.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ota2 h1 {
+    /* width: 235px; */
+    align-items: center;
+}
+.ota3{
+    margin: auto;
+}
+.big-text{
+    width: 966px;
+    height: 202px;
+    background-color: #F1A90054;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ota4{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 64px;
+    padding-bottom: 34px;
+}
+.box5{
+     width: 56px;
+    height: 46px;
+}
+.box2{
+      display: flex;
+    /* justify-content: space-between; */
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    height: 82px;
+
+}
+.ota5{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+   
